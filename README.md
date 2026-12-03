@@ -4,11 +4,11 @@
 
 - 游戏地址：https://nizameiyoukunkun.github.io/gaoshu-game/
 - 兼容旧地址：https://nizameiyoukunkun.github.io/shiri-todo/math-whack/
-- `index.html` 是完整的静态游戏，内含四章题库、公式渲染器、奶鼠图片、动画、样式、音效和音乐，无需安装依赖或构建。
+- `index.html` 是完整的静态游戏，内含四章共 338 道题、公式渲染器、奶鼠图片、动画、样式、音效和音乐，无需安装依赖或构建。
 - GitHub Pages 发布方式：`main` 分支的仓库根目录 `/`。
 - 原游戏首次迁入的 Git blob：`18f1eec89346f785f001a7d9ce33fe4b4f06cbd7`，内容保持原样。
 - 原仓库、待办应用及旧游戏源码继续保留；新站验证成功后才在旧入口添加跳转。
-- 游戏进度使用浏览器本地存储；请勿清除站点数据。两个地址原有的本地记录不会自动合并。
+- 游戏进度使用浏览器本地存储；请勿清除站点数据。新旧地址同属 `nizameiyoukunkun.github.io`，并沿用原存储键，同一浏览器中可继续读取原记录。
 
 ## 署名与素材
 
